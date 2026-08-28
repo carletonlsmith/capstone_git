@@ -1,0 +1,13 @@
+*.csv
+*.xlsx
+*.xls
+*.json
+*.xml
+*.db
+*.sqlite
+*.ipynb_checkpoints
+*.DS_Store
+*.log
+*.tmp
+*.bak
+*.swp
